@@ -1,0 +1,1 @@
+# hiddenmenu.ahk
